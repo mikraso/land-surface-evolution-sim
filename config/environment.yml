@@ -1,0 +1,8 @@
+name: land-surface-evolution-sim
+dependencies:
+  - ffmpeg
+  - matplotlib
+  - numpy
+  - pyqt
+  - rasterio
+  - scipy
